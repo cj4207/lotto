@@ -6,6 +6,18 @@ export interface DrawResult {
 
 export const LOTTO_HISTORY: DrawResult[] = [
   {
+    "drawNo": 1253,
+    "numbers": [
+      6,
+      12,
+      16,
+      20,
+      32,
+      41
+    ],
+    "bonus": 18
+  },
+  {
     "drawNo": 1252,
     "numbers": [
       9,
@@ -2392,17 +2404,5 @@ export const LOTTO_HISTORY: DrawResult[] = [
       41
     ],
     "bonus": 37
-  },
-  {
-    "drawNo": 1044,
-    "numbers": [
-      12,
-      17,
-      20,
-      26,
-      28,
-      36
-    ],
-    "bonus": 4
   }
 ];
